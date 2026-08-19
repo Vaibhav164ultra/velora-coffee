@@ -1,0 +1,1 @@
+- [External image verification](external-image-verification.md) — verify remote image URLs before release; graceful fallbacks should remain in place for runtime failures.

@@ -1,0 +1,6 @@
+{
+  "buildCommand": "pnpm --filter @workspace/velora-coffee run build",
+  "outputDirectory": "artifacts/velora-coffee/dist/public",
+  "framework": "vite",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
